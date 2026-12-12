@@ -1,9 +1,0 @@
-# Extra dependencies for re-running the training notebook (Google Colab already has most of them).
--r requirements.txt
-pandas
-numpy
-scikit-learn
-matplotlib
-wordcloud
-datasets
-accelerate
