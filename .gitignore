@@ -1,0 +1,24 @@
+# Data
+fake_job_postings.csv
+archive*.zip
+data/
+
+# Trained models and checkpoints
+distilbert-fake-jobs/
+*.bin
+*.safetensors
+*.pt
+*.h5
+thresholds.json
+
+# Secrets
+.env
+*.env
+secrets.toml
+.streamlit/secrets.toml
+
+# Python / notebook noise
+__pycache__/
+.ipynb_checkpoints/
+*.pyc
+.DS_Store

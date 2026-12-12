@@ -1,0 +1,11 @@
+Example,Risk score,Model tier,Final verdict,Red flags
+Honest 1 (Ugandan supermarket cashier),0.013,Suspicious,Suspicious,none
+Honest 2 (NGO field officer),0.007,Suspicious,Suspicious,none
+Honest 3 (hospital nursing assistant),0.001,Legitimate-looking,Legitimate-looking,none
+Honest 4 (accounting assistant),0.038,Suspicious,Suspicious,none
+Honest 5 (hotel receptionist),0.948,Likely Fraudulent,Likely Fraudulent,none
+Scam 1 (WhatsApp registration fee),0.996,Likely Fraudulent,Likely Fraudulent,Asks for a fee or payment; Contact through a chat app; Unrealistic promises
+Scam 2 (fake government recruitment),0.999,Likely Fraudulent,Likely Fraudulent,Asks for a fee or payment; Asks for sensitive personal or financial details; Contact through a chat app
+Scam 3 (fake overseas recruitment),0.007,Suspicious,Suspicious,Asks for sensitive personal or financial details; Contact through a chat app
+Scam 4 (fake online typing job),0.999,Likely Fraudulent,Likely Fraudulent,Asks for a fee or payment; Contact through a chat app
+Scam 5 (fake supermarket recruitment),0.024,Suspicious,Suspicious,Asks for sensitive personal or financial details; Contact through a chat app; Unrealistic promises

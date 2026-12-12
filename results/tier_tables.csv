@@ -1,0 +1,7 @@
+Outcome,Ads,Of which really fraudulent,Fraud rate in tier,Set
+Legitimate-looking,2110,5,0.2%,validation
+Suspicious,180,20,11.1%,validation
+Likely Fraudulent,90,81,90.0%,validation
+Legitimate-looking,2078,5,0.2%,test
+Suspicious,201,15,7.5%,test
+Likely Fraudulent,102,86,84.3%,test
