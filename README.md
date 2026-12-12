@@ -262,4 +262,4 @@ The project was completed collaboratively. The contributions below should be upd
 - **Pre-trained model:** `distilbert-base-uncased`, introduced by Sanh et al. (2019).
 - **Libraries and tools:** Python, pandas, scikit-learn, PyTorch, Hugging Face Transformers, Hugging Face Datasets, Hugging Face Hub, Streamlit, matplotlib and wordcloud.
 
-**AI assistance:** We used AI tools to assist with understanding errors, developing parts of the code and improving documentation. All code was reviewed, tested and adapted by the group."
+**AI assistance:** We used AI tools to assist with understanding errors and improving documentation. All code was reviewed, tested and adapted by the group."
