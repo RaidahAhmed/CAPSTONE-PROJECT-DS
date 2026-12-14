@@ -10,7 +10,7 @@ Applied Data Science Capstone Project
 | **Group members** | Ntale Raidah, Nawe Abaasa |
 | **Hosted application** | https://capstone-project-ds-hwqwkra4aaj4efsuvgytxu.streamlit.app/ |
 | **Model (Hugging Face Hub)** | https://huggingface.co/RaidahAhmed/fake-job-detector-distilbert |
-| **Video presentation** | [Add Google Drive link] |
+| **Video presentation** | https://drive.google.com/file/d/1qruZy4YhmHTtVQsEzOD83UCPO8R3ikQU/view?usp=drivesdk |
 
 
 
